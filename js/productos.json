@@ -1,0 +1,303 @@
+[
+    {
+        "id": "abrigo-01",
+        "titulo": "Abrigo 1",
+        "imagen": "./img/abrigos/01.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 8000
+    },
+    {
+        "id": "abrigo-02",
+        "titulo": "Abrigo 2",
+        "imagen": "./img/abrigos/02.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "abrigo-03",
+        "titulo": "Abrigo 3",
+        "imagen": "./img/abrigos/03.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 2000
+    },
+    {
+        "id": "abrigo-04",
+        "titulo": "Abrigo 4",
+        "imagen": "./img/abrigos/04.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "abrigo-05",
+        "titulo": "Abrigo 5",
+        "imagen": "./img/abrigos/05.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "camiseta-01",
+        "titulo": "Camiseta 1",
+        "imagen": "./img/camisetas/01.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 800
+    },
+    {
+        "id": "camiseta-02",
+        "titulo": "Camiseta 2",
+        "imagen": "./img/camisetas/02.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 400
+    },
+    {
+        "id": "camiseta-03",
+        "titulo": "Camiseta 3",
+        "imagen": "./img/camisetas/03.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 400
+    },
+    {
+        "id": "camiseta-04",
+        "titulo": "Camiseta 4",
+        "imagen": "./img/camisetas/04.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 200
+    },
+    {
+        "id": "camiseta-05",
+        "titulo": "Camiseta 5",
+        "imagen": "./img/camisetas/05.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 100
+    },
+    {
+        "id": "camiseta-06",
+        "titulo": "Camiseta 6",
+        "imagen": "./img/camisetas/06.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 350
+    },
+    {
+        "id": "camiseta-07",
+        "titulo": "Camiseta 7",
+        "imagen": "./img/camisetas/07.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 200
+    },
+    {
+        "id": "camiseta-08",
+        "titulo": "Camiseta 8",
+        "imagen": "./img/camisetas/08.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 400
+    },
+    {
+        "id": "pantalon-01",
+        "titulo": "Pantalón 1",
+        "imagen": "./img/pantalones/01.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "pantalon-02",
+        "titulo": "Pantalón 0",
+        "imagen": "./img/pantalones/02.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 1500
+    },
+    {
+        "id": "pantalon-03",
+        "titulo": "Pantalón 3",
+        "imagen": "./img/pantalones/03.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 1500
+    },
+    {
+        "id": "pantalon-04",
+        "titulo": "Pantalón 4",
+        "imagen": "./img/pantalones/04.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 5000
+    },
+    {
+        "id": "pantalon-05",
+        "titulo": "Pantalón 5",
+        "imagen": "./img/pantalones/05.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 5000
+    },
+    {
+        "id": "perfume-01",
+        "titulo": "Dolce Gabbana",
+        "imagen": "./img/perfumes/dolce.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesM"
+        },
+        "precio": 1906
+    },
+    {
+        "id": "perfume-02",
+        "titulo": "Eau de toilette",
+        "imagen": "./img/perfumes/eaudetoilette.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesM"
+        },
+        "precio": 2500
+    },
+    {
+        "id": "perfume-03",
+        "titulo": "Paradoxe",
+        "imagen": "./img/perfumes/prada.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesM"
+        },
+        "precio": 2500
+    },
+    {
+        "id": "perfume-04",
+        "titulo": "Tom Ford",
+        "imagen": "./img/perfumes/tomford.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesM"
+        },
+        "precio": 5119
+    },
+    {
+        "id": "perfume-05",
+        "titulo": "Nude Musk",
+        "imagen": "./img/perfumes/adolf.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesM"
+        },
+        "precio": 1594
+    },
+    {
+        "id": "perfume-06",
+        "titulo": "Mugler Angel",
+        "imagen": "./img/perfumes/est.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesM"
+        },
+        "precio": 1103
+    },
+    {
+        "id": "perfume-07",
+        "titulo": "Dior Sauvage",
+        "imagen": "./img/perfumes/diorH.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesH"
+        },
+        "precio": 1906
+    },
+    {
+        "id": "perfume-08",
+        "titulo": "Versace Eros",
+        "imagen": "./img/perfumes/ver.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesH"
+        },
+        "precio": 1906
+    },
+    {
+        "id": "perfume-09",
+        "titulo": "Chanel Bleu",
+        "imagen": "./img/perfumes/chanel.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesH"
+        },
+        "precio": 4250
+    },
+    {
+        "id": "perfume-10",
+        "titulo": "Jean Paul Gaultier",
+        "imagen": "./img/perfumes/jean.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesH"
+        },
+        "precio": 2990
+    },
+    {
+        "id": "perfume-11",
+        "titulo": "Salvatore Ferragamo",
+        "imagen": "./img/perfumes/uo.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesH"
+        },
+        "precio": 1050
+    },
+    {
+        "id": "perfume-12",
+        "titulo": "Tom Ford",
+        "imagen": "./img/perfumes/tf.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumesH"
+        },
+        "precio": 2600
+    }
+
+]
